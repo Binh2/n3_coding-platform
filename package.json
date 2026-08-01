@@ -1,0 +1,17 @@
+{
+	"type": "module",
+	"scripts": {
+		"server": "PORT=3000 nodemon server.js",
+		"serverOnWatch": "PORT=4000 nodemon server.js",
+		"watch": "browser-sync start --proxy 'localhost:4000' --files '' --ignore '/backend/* /node_modules/*' --port 3000",
+		"dev": "concurrently \"npm run serverOnWatch\" \"npm run watch\""
+	},
+	"devDependencies": {
+		"browser-sync": "^3.0.4",
+		"concurrently": "^10.0.4",
+		"nodemon": "^3.1.14"
+	},
+	"dependencies": {
+		"esbuild": "^0.28.1"
+	}
+}

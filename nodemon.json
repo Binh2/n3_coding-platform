@@ -1,0 +1,8 @@
+{
+  "watch": ["*"],
+  "ignore": ["/node_modules/*", "/backend/*"],
+  "ext": "js,json,html,css",
+  "events": {
+    "restart": "browser-sync reload"
+  }
+}
